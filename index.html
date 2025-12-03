@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Emma Ziala - Conseils sur l'amour et les relations">
+    <title>Emma Ziala - L'Amour et les Relations 💕</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Canvas for particles -->
+    <canvas id="hearts-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Emma Ziala</span>
+            </div>
+            <div class="nav-links">
+                <a href="#about">À Propos</a>
+                <a href="#gallery">Galerie</a>
+                <a href="#quotes">Citations</a>
+                <a href="#tiktok">TikTok</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="emma-profile.jpg" alt="Emma Ziala">
+            </div>
+            <div class="hero-text">
+                <h1>Emma Ziala</h1>
+                <p class="subtitle">Conseils sur l'amour et les relations 💕</p>
+                <p>Bienvenue ! Je partage mes réflexions sur l'amour, les relations et les moments difficiles du cœur.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.tiktok.com/@emmaziala" target="_blank" rel="noopener" class="btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor" style="margin-right: 8px;">
+                            <path
+                                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 1 0-1 13.6 6.84 6.84 0 0 0 6.9-6.9V8a8.16 8.16 0 0 0 3.33 1.31v-3.45a4.86 4.86 0 0 1 0-2.17z" />
+                        </svg>
+                        TikTok
+                    </a>
+                    <a href="https://www.instagram.com/emmaziala" target="_blank" rel="noopener" class="btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="margin-right: 8px;">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>À Propos de Moi</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="emma-about.jpg" alt="Emma Ziala">
+                </div>
+                <div class="about-text">
+                    <p>
+                        Bonjour, je suis Emma ! Passionnée par les relations humaines et l'amour sous toutes ses formes,
+                        j'ai décidé de partager mon expérience et mes réflexions sur TikTok et Instagram.
+                    </p>
+                    <p>
+                        À travers mes contenus, je parle des hauts et des bas de l'amour, des moments de doute,
+                        de la communication dans le couple, et de tout ce qui touche au cœur.
+                    </p>
+                    <p>
+                        Je crois fermement que chaque relation est unique et mérite d'être cultivée avec attention,
+                        compassion et honnêteté.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2>Ma Vie en Images</h2>
+            <div class="gallery-grid">
+                <img src="emma-lifestyle-1.jpg" alt="Emma 1" loading="lazy">
+                <img src="emma-lifestyle-2.jpg" alt="Emma 2" loading="lazy">
+                <img src="emma-lifestyle-3.jpg" alt="Emma 3" loading="lazy">
+                <img src="emma-lifestyle-4.jpg" alt="Emma 4" loading="lazy">
+                <img src="emma-lifestyle-5.jpg" alt="Emma 5" loading="lazy">
+                <img src="emma-lifestyle-6.jpg" alt="Emma 6" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Quotes Section -->
+    <section class="quotes" id="quotes">
+        <div class="container">
+            <h2>Citations sur l'Amour 💭</h2>
+            <div class="quotes-carousel">
+                <button class="carousel-btn prev" aria-label="Précédent">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <div class="quotes-container">
+                    <div class="quote-card active">
+                        <div class="quote-icon">💕</div>
+                        <p class="quote-text">"L'amour ne se trouve pas, il se construit jour après jour avec patience
+                            et sincérité."</p>
+                        <p class="quote-author">- Emma</p>
+                    </div>
+                    <div class="quote-card">
+                        <div class="quote-icon">💖</div>
+                        <p class="quote-text">"Dans les moments difficiles, c'est la communication qui sauve un couple,
+                            pas le silence."</p>
+                        <p class="quote-author">- Emma</p>
+                    </div>
+                    <div class="quote-card">
+                        <div class="quote-icon">✨</div>
+                        <p class="quote-text">"Aimer quelqu'un, c'est accepter ses imperfections tout en l'encourageant
+                            à devenir meilleur."</p>
+                        <p class="quote-author">- Emma</p>
+                    </div>
+                    <div class="quote-card">
+                        <div class="quote-icon">🌸</div>
+                        <p class="quote-text">"Le plus grand acte d'amour est de s'aimer soi-même d'abord, pour mieux
+                            aimer les autres."</p>
+                        <p class="quote-author">- Emma</p>
+                    </div>
+                    <div class="quote-card">
+                        <div class="quote-icon">🌟</div>
+                        <p class="quote-text">"Une relation saine, c'est deux personnes complètes qui choisissent de
+                            partager leur vie, pas deux moitiés qui se cherchent."</p>
+                        <p class="quote-author">- Emma</p>
+                    </div>
+                </div>
+                <button class="carousel-btn next" aria-label="Suivant">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+            <div class="carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- TikTok Section -->
+    <section class="tiktok-section" id="tiktok">
+        <div class="container">
+            <h2>Mes Vidéos TikTok</h2>
+            <div class="tiktok-embed-container">
+                <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@emmaziala" data-unique-id="emmaziala"
+                    data-embed-type="creator">
+                    <section>
+                        <a target="_blank" href="https://www.tiktok.com/@emmaziala">@emmaziala</a>
+                    </section>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Mes Services</h2>
+            <div class="services-grid">
+                <!-- eBook -->
+                <div class="service-card">
+                    <h3>📖 L'Amour par Emma</h3>
+                    <p>Mon livre numérique complet sur l'amour et les relations. Découvrez mes conseils, mes expériences
+                        et mes stratégies pour construire une relation épanouie.</p>
+                    <ul>
+                        <li>✓ 150+ pages de conseils pratiques</li>
+                        <li>✓ Exercices et réflexions guidées</li>
+                        <li>✓ Cas réels et témoignages</li>
+                        <li>✓ Format PDF téléchargeable</li>
+                    </ul>
+                    <div class="price">29,99€</div>
+                    <button class="btn">Acheter le Livre</button>
+                </div>
+
+                <!-- Consultation -->
+                <div class="service-card">
+                    <h3>💬 Consultation Privée</h3>
+                    <p>Une session personnalisée en visio pour discuter de vos défis relationnels et trouver des
+                        solutions adaptées à votre situation.</p>
+                    <ul>
+                        <li>✓ 1 heure de coaching individuel</li>
+                        <li>✓ Conseils personnalisés</li>
+                        <li>✓ Support par email (7 jours)</li>
+                        <li>✓ Session en visio Zoom</li>
+                    </ul>
+                    <div class="price">79,99€</div>
+                    <button class="btn">Réserver</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contactez-Moi</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Votre nom" required>
+                <input type="email" placeholder="Votre email" required>
+                <textarea rows="5" placeholder="Votre message" required></textarea>
+                <button type="submit" class="btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Emma Ziala. Tous droits réservés.</p>
+            <p>Propulsé par <a href="https://kev-akimbo.com/" target="_blank" rel="noopener">KEV AKIMBO</a></p>
+        </div>
+    </footer>
+
+    <script src="https://www.tiktok.com/embed.js" async></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
